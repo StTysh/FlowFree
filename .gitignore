@@ -1,0 +1,99 @@
+# FlowFree
+# Windows-first local desktop dictation app with:
+# - npm/TypeScript workspaces
+# - Vite + React desktop UI
+# - Tauri/Rust native shell
+# - Python ASR and rewrite services
+# - local model/runtime configuration, logs, and temporary outputs
+
+## OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+## Node / TypeScript workspace artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+**/coverage/
+.vite/
+**/.vite/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+
+## Python environments, caches, and build outputs
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.ruff_cache/
+**/.ruff_cache/
+.hypothesis/
+**/.hypothesis/
+.tox/
+**/.tox/
+.nox/
+**/.nox/
+.coverage
+.coverage.*
+htmlcov/
+.eggs/
+**/.eggs/
+*.egg-info/
+**/*.egg-info/
+pip-wheel-metadata/
+
+## Rust / Tauri build products
+target/
+**/target/
+apps/desktop/src-tauri/gen/
+apps/desktop/src-tauri/.cargo/
+
+## Local logs and runtime dumps
+*.log
+logs/
+**/logs/
+*.pid
+*.pid.lock
+*.stackdump
+
+## Temporary files
+tmp/
+temp/
+.tmp/
+test-results/
+playwright-report/
+.nyc_output/
+
+## Local FlowFree runtime artifacts
+.flowfree/
+.flowfree-cache/
+runtime/
+artifacts/
+
+## Internal planning and handoff notes
+docs/contributing.md
+docs/dictation-app-spec.md
+docs/flow-free-handoff.md
+docs/flow-free-next-pass-report.md
+docs/status-report-template.md

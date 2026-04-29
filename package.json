@@ -1,0 +1,31 @@
+{
+  "name": "flowfree",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.6.2",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "bootstrap": "node ./scripts/bootstrap.mjs",
+    "build": "tsc -b tsconfig.json",
+    "typecheck": "tsc -b tsconfig.json --pretty false",
+    "test": "npm run test --workspaces --if-present",
+    "validate:workspace": "node ./scripts/validate-workspace.mjs",
+    "validate:milestone1": "powershell -ExecutionPolicy Bypass -File ./scripts/validate-milestone1.ps1",
+    "validate:milestone2": "powershell -ExecutionPolicy Bypass -File ./scripts/validate-milestone2-asr-smoke.ps1",
+    "validate:milestone3": "powershell -ExecutionPolicy Bypass -File ./scripts/validate-milestone3.ps1",
+    "validate:milestone4": "powershell -ExecutionPolicy Bypass -File ./scripts/validate-milestone4.ps1",
+    "validate:milestone5": "powershell -ExecutionPolicy Bypass -File ./scripts/validate-milestone5.ps1",
+    "validate:milestone7": "powershell -ExecutionPolicy Bypass -File ./scripts/validate-milestone7.ps1",
+    "validate:full": "npm run validate:milestone7",
+    "validate": "npm run validate:full"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3"
+  }
+}
